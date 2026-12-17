@@ -25,7 +25,7 @@ export const resumeData = {
     },
     experience: [
         {
-            title: "Software Engineer",
+            title: "Software Engineer → Senior Software Engineer (effective Jan 2027)",
             company: "Arctera India Pvt. Ltd.",
             location: "Pune, Maharashtra",
             period: "October 2025 -- Present",
@@ -121,6 +121,7 @@ export const resumeData = {
         }
     ],
     achievements: [
+        "Promoted to Senior Software Engineer within 15 months of joining (effective Jan 2027)",
         "STAR Performance Award: Awarded for outstanding contributions to Teamcenter 2506 product Development.",
         "Finalist, IBM Z Datathon (Top 1% among 1600+ participants)",
         "AWS Cloud Technical Essentials Certified",
