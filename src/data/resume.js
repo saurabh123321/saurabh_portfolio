@@ -4,7 +4,7 @@ export const resumeData = {
     name: "Saurabh Khule",
     role: "Full-Stack Software Engineer",
     profileImage: profileImg,
-    summary: "Full-Stack Software Engineer with 3+ years of development experience in enterprise-grade systems using C++, ReactJS, Java and Python. Proficient in developing reusable UI components, high-performance APIs, and automation scripts that streamline development and boost scalability. Experienced in Agile environments, CI/CD pipelines, and cross-functional collaboration.",
+    summary: "Software Engineer with 4 years of experience building scalable enterprise and backend systems using Java, Spring Boot, REST APIs, and C++. Experienced in distributed systems, service-oriented architecture, multithreading, performance optimization, API development, and production debugging. Proven track record of improving backend performance, developing reliable services, and delivering high-impact features for large-scale enterprise platforms.",
     contact: {
         phone: "+91 7888268378",
         email: "saurabhkhule143@gmail.com",
@@ -18,10 +18,10 @@ export const resumeData = {
         ]
     },
     skills: {
-        languages: ["C++", "Java", "Python", "JavaScript", "SQL"],
-        frameworks: ["Spring Boot", "ReactJS", "Tailwind CSS", "Jest", "jUnit", "xUnit", "Git", "GWT"],
-        databases: ["MySQL", "MongoDB", "Firebase", "PostgreSQL", "SQLite"],
-        other: ["Agile", "Microservices", "REST APIs", "CI/CD", "AWS (Certified)", "Jenkins", "Jira", "Bitbucket"]
+        languages: ["Java", "C++", "Python", "JavaScript", "SQL"],
+        frameworks: ["Spring Boot", "Hibernate", "ReactJS", "Tailwind CSS", "Jest", "jUnit", "xUnit", "Playwright", "Git", "GWT"],
+        databases: ["PostgreSQL", "Oracle", "MongoDB", "MySQL", "Firebase", "SQLite"],
+        other: ["Agile", "Microservices", "REST APIs", "Service-Oriented Architecture", "Multithreading", "CI/CD", "Docker", "Maven", "AWS (Certified)", "Jenkins", "Jira", "Bitbucket", "Postman", "SonarQube", "Artifactory", "Claude", "GitHub Copilot", "RAG", "MCP", "LLMs"]
     },
     experience: [
         {
@@ -31,6 +31,7 @@ export const resumeData = {
             period: "October 2025 -- Present",
             description: [
                 "Developing and enhancing the Data Insight platform focused on large-scale data governance, compliance, and analytics across enterprise storage systems.",
+                "Designed and implemented a Telemetry service to collect operational insights from customer environments, enabling data-driven product improvements and operational analysis.",
                 "Optimized API performance by introducing Guava-based caching, reducing redundant database calls and improving response time from 60 seconds to 1–2 seconds for large data.",
                 "Resolved a critical production performance issue by replacing uncontrolled 50+ thread spawning with a thread pool and timeout-based execution model, preventing UI hangs and improving responsiveness during distributed data collection.",
                 "Debugged and resolved complex production issues related to file classification, audit pipelines, and workflow processing, improving system stability and reducing recurring failures.",
